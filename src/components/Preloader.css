@@ -1,0 +1,18 @@
+.preloader{position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;background:#2e1114;overflow:hidden;transition:opacity .7s ease,transform .7s cubic-bezier(.76,0,.24,1)}
+.preloader--hide{opacity:0;transform:scale(1.06);pointer-events:none}
+.preloader__glow{position:absolute;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(212,175,118,.2) 0%,transparent 70%);filter:blur(20px);animation:pulseGlow 2.4s ease-in-out infinite}
+.preloader__center{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;z-index:2}
+.preloader__logo-wrap{position:relative;width:150px;height:150px;display:flex;align-items:center;justify-content:center;margin-bottom:24px}
+.preloader__ring{position:absolute;inset:0;border-radius:50%;border:2px solid rgba(212,175,118,.18);border-top-color:#d4af76;border-right-color:#d4af76;animation:spin 1.6s linear infinite}
+.preloader__ring-inner{position:absolute;inset:8px;border-radius:50%;border:1px dashed rgba(212,175,118,.35);animation:spinReverse 6s linear infinite}
+.preloader__logo{width:120px;height:120px;object-fit:contain;border-radius:50%;animation:logoFloat 2.2s ease-in-out infinite;filter:drop-shadow(0 8px 20px rgba(0,0,0,.55))}
+.preloader__title{margin:0;font-family:Georgia,serif;font-size:28px;letter-spacing:.18em;color:#f4e4c1;text-transform:uppercase;animation:fadeUp .8s ease forwards}
+.preloader__subtitle{margin:8px 0 26px;font-size:11px;letter-spacing:.28em;color:#adadad;text-transform:uppercase}
+.preloader__bar{width:240px;height:3px;background:rgba(255,255,255,.12);border-radius:99px;overflow:hidden;position:relative}
+.preloader__bar-fill{height:100%;background:linear-gradient(90deg,#8b6938,#f4e4c1,#d4af76);border-radius:99px;transition:width .18s ease-out;box-shadow:0 0 12px rgba(212,175,118,.6)}
+.preloader__percent{margin-top:10px;font-size:12px;letter-spacing:.15em;color:#d4af76;font-variant-numeric:tabular-nums}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes spinReverse{to{transform:rotate(-360deg)}}
+@keyframes logoFloat{0%,100%{transform:scale(1) translateY(0)}50%{transform:scale(1.04) translateY(-4px)}}
+@keyframes pulseGlow{0%,100%{transform:scale(.95);opacity:.6}50%{transform:scale(1.15);opacity:1}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
